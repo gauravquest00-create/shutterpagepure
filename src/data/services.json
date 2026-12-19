@@ -1,0 +1,94 @@
+{
+  "heading": "Our Services",
+  "subtitlePrefix": "Designed to capture every",
+  "subtitleHighlight": "beautiful moment.",
+  "featuredImage": {
+    "src": "/images/services/wedding-ceremony.jpg",
+    "alt": "Indian wedding couple exchanging floral garlands under warm chandeliers",
+    "caption": "Signature Full-Day Editorial Coverage"
+  },
+  "services": [
+    {
+      "id": "pre-wedding",
+      "title": "Pre-Wedding Shoots",
+      "shortTitle": "Pre-Wedding Shoots",
+      "summary": "Creative sessions to tell your love story.",
+      "description": "Relaxed golden-hour portraits at architectural landmarks, coastal retreats, or intimate outdoor settings tailored to your chemistry and personal style.",
+      "icon": "rings",
+      "image": "/images/services/pre-wedding.jpg",
+      "imageAlt": "Couple holding hands at sunset during a pre-wedding portrait shoot",
+      "featuredOnHome": true,
+      "deliverables": [
+        "Concept styling & location scouting",
+        "4–6 hours of golden-hour coverage",
+        "80+ colour-graded editorial portraits"
+      ]
+    },
+    {
+      "id": "wedding-ceremony",
+      "title": "Wedding Ceremony",
+      "shortTitle": "Wedding Ceremony",
+      "summary": "Complete coverage of your big day.",
+      "description": "From quiet morning bridal preparations to the sacred pheras and varmala, we document every ritual, family emotion, and architectural detail seamlessly.",
+      "icon": "mandap",
+      "image": "/images/services/wedding-ceremony.jpg",
+      "imageAlt": "Indian bride and groom exchanging garlands under floral canopy",
+      "featuredOnHome": true,
+      "deliverables": [
+        "Dual lead candid photographers",
+        "Traditional & documentary coverage",
+        "Curated online heirloom gallery"
+      ]
+    },
+    {
+      "id": "reception-events",
+      "title": "Reception Events",
+      "shortTitle": "Reception Events",
+      "summary": "Celebrate your new journey with style.",
+      "description": "Atmospheric evening photography capturing grand entrances, heartfelt toasts, first dances under fairy lights, and late-night celebrations.",
+      "icon": "camera",
+      "image": "/images/services/reception.jpg",
+      "imageAlt": "Newlywed couple dancing under glowing reception chandeliers",
+      "featuredOnHome": true,
+      "deliverables": [
+        "Low-light editorial lighting setup",
+        "Couple portraits before guest arrival",
+        "High-energy dance floor storytelling"
+      ]
+    },
+    {
+      "id": "destination-weddings",
+      "title": "Destination Weddings",
+      "shortTitle": "Destination Weddings",
+      "summary": "Multi-day luxury coverage across iconic venues.",
+      "description": "Comprehensive multi-day storytelling for palace, beach, and mountain celebrations across Rajasthan, Goa, Kerala, and international destinations.",
+      "icon": "compass",
+      "image": "/images/services/destination.jpg",
+      "imageAlt": "Couple walking through a heritage Rajasthani palace courtyard",
+      "featuredOnHome": false,
+      "deliverables": [
+        "Dedicated 2–4 day creative team",
+        "Pre-event venue light recce",
+        "Same-day preview highlights"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How far in advance should we book our wedding dates?",
+      "answer": "We accept a limited number of weddings each season to give every couple our full creative attention. Most couples reserve their dates 6 to 12 months in advance, especially for peak November–February dates."
+    },
+    {
+      "question": "Do you travel for destination weddings outside New Delhi?",
+      "answer": "Yes. Over half of our weddings take place across Udaipur, Jaipur, Jodhpur, Goa, Rishikesh, and international venues. Travel and stay logistics are transparently outlined in your custom proposal."
+    },
+    {
+      "question": "When will we receive our edited wedding photographs?",
+      "answer": "You will receive a curated preview of 40–50 signature images within 72 hours of your celebration. The complete high-resolution gallery is delivered within 4 to 6 weeks."
+    },
+    {
+      "question": "Can we customise a package for intimate or multi-day weddings?",
+      "answer": "Absolutely. Every celebration has its own rhythm. Use our three signature tiers as a starting point, and we will tailor hours, team size, and heirloom albums to fit your exact itinerary."
+    }
+  ]
+}

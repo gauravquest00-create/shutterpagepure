@@ -1,0 +1,143 @@
+.enquiry-form-card {
+  padding: 36px 34px;
+  border-radius: var(--radius-lg);
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-soft);
+}
+
+.enquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.enquiry-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.enquiry-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.enquiry-form__label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+}
+
+.enquiry-form__input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-size: 0.92rem;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.enquiry-form__input::placeholder {
+  color: rgba(117, 103, 94, 0.65);
+}
+
+.enquiry-form__input:focus {
+  outline: none;
+  border-color: var(--color-champagne-deep);
+  background-color: var(--color-white);
+  box-shadow: 0 0 0 3px rgba(198, 165, 134, 0.22);
+}
+
+.enquiry-form__input--error {
+  border-color: #A63A3A;
+}
+
+.enquiry-form__textarea {
+  resize: vertical;
+  min-height: 108px;
+}
+
+.enquiry-form__error {
+  font-size: 0.78rem;
+  color: #9A2F2F;
+}
+
+.enquiry-form__submit {
+  width: 100%;
+  padding: 14px 24px;
+  margin-top: 4px;
+}
+
+.enquiry-form__submit:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.enquiry-form__spinner {
+  animation: enquirySpin 0.9s linear infinite;
+}
+
+@keyframes enquirySpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.enquiry-form__demo-panel {
+  margin-top: 22px;
+  padding: 20px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-champagne);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.enquiry-form__demo-panel--success {
+  background-color: #F4EFE6;
+  border-color: #8C7355;
+}
+
+.enquiry-form__demo-panel--error {
+  background-color: #FDF3F2;
+  border-color: #C76D6D;
+}
+
+.enquiry-form__demo-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-primary);
+  font-size: 0.94rem;
+}
+
+.enquiry-form__demo-note {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+.enquiry-form__demo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .enquiry-form-card {
+    padding: 24px 20px;
+  }
+
+  .enquiry-form__row {
+    grid-template-columns: 1fr;
+  }
+}

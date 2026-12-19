@@ -1,0 +1,64 @@
+{
+  "heading": "Our Packages",
+  "subheading": "Transparent collections crafted for intimate vows and multi-day grand celebrations.",
+  "ctaLabel": "Enquire Now",
+  "ctaHref": "/contact",
+  "packages": [
+    {
+      "id": "basic",
+      "name": "Basic",
+      "tagline": "Essential coverage for your big day.",
+      "price": "₹1,25,000",
+      "duration": "1 Day · Up to 8 Hours",
+      "featured": false,
+      "deliverables": [
+        "1 Lead Candid Photographer + 1 Traditional Photographer",
+        "350+ High-Resolution Edited Images",
+        "Online Password-Protected Gallery",
+        "72-Hour Signature Preview (25 Images)",
+        "Pre-Wedding Consultation & Timeline Planning"
+      ]
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "tagline": "More moments, deeper memories.",
+      "price": "₹2,40,000",
+      "duration": "2 Days · Full Event Coverage",
+      "featured": true,
+      "badge": "Most Popular",
+      "deliverables": [
+        "2 Lead Candid Photographers + 1 Traditional Photographer",
+        "Complimentary Pre-Wedding Portrait Session",
+        "750+ High-Resolution Edited Images",
+        "Handcrafted 40-Page Linen Heirloom Album",
+        "72-Hour Signature Preview (50 Images)",
+        "Online Gallery with Print Store Access"
+      ]
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "tagline": "Complete coverage for your special day.",
+      "price": "₹4,20,000",
+      "duration": "3 Days · Destination & Multi-Event",
+      "featured": false,
+      "deliverables": [
+        "2 Lead Candid Photographers + 2 Associate Photographers",
+        "Full Destination Pre-Wedding Editorial Shoot",
+        "1,200+ High-Resolution Edited Images",
+        "2 Fine-Art Archival Albums + Parent Mini-Albums",
+        "Same-Day Highlight Edits for Social Sharing",
+        "Dedicated Creative Director & Venue Light Recce"
+      ]
+    }
+  ],
+  "comparisonFeatures": [
+    { "feature": "Coverage Duration", "basic": "1 Day (8 hrs)", "standard": "2 Days", "premium": "3 Days" },
+    { "feature": "Lead Candid Photographers", "basic": "1", "standard": "2", "premium": "2 + 2 Associates" },
+    { "feature": "Pre-Wedding Shoot", "basic": "Add-on", "standard": "Included", "premium": "Destination Included" },
+    { "feature": "Edited High-Res Images", "basic": "350+", "standard": "750+", "premium": "1,200+" },
+    { "feature": "Fine-Art Heirloom Album", "basic": "Add-on", "standard": "1 Linen Album", "premium": "2 Archival + 2 Parent" },
+    { "feature": "Preview Turnaround", "basic": "72 Hours", "standard": "72 Hours", "premium": "Same-Day Highlights" }
+  ]
+}

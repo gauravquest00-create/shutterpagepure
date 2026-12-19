@@ -1,0 +1,49 @@
+:root {
+  /* Core Palette (PURE Design System) */
+  --color-bg-primary: #F8F1E9;
+  --color-bg-secondary: #F1E5D9;
+  --color-bg-soft-beige: #E8D6C5;
+  --color-champagne: #C6A586;
+  --color-champagne-deep: #9F7854;
+  --color-text-primary: #211B18;
+  --color-text-secondary: #75675E;
+  --color-dark-section: #211B18;
+  --color-white: #FFFFFF;
+
+  /* Borders & Overlays */
+  --color-border-subtle: rgba(33, 27, 24, 0.12);
+  --color-border-medium: rgba(33, 27, 24, 0.24);
+  --color-border-light: rgba(248, 241, 233, 0.22);
+  --color-surface-card: rgba(255, 255, 255, 0.56);
+  --color-surface-glass: rgba(248, 241, 233, 0.88);
+  --color-overlay-dark: rgba(24, 19, 16, 0.62);
+
+  /* Typography */
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: var(--font-alex-brush), "Alex Brush", cursive;
+
+  /* Spacing & Layout */
+  --container-max: 1320px;
+  --container-narrow: 1080px;
+  --gutter-desktop: 48px;
+  --gutter-tablet: 32px;
+  --gutter-mobile: 20px;
+  --header-height: 84px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 240ms var(--ease-editorial);
+  --transition-medium: 420ms var(--ease-editorial);
+  --transition-slow: 720ms var(--ease-editorial);
+
+  /* Shadows */
+  --shadow-soft: 0 18px 44px rgba(33, 27, 24, 0.08);
+  --shadow-card: 0 10px 28px rgba(33, 27, 24, 0.06);
+}

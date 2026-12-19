@@ -1,0 +1,119 @@
+.mobile-nav {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mobile-nav__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(33, 27, 24, 0.48);
+  backdrop-filter: blur(4px);
+}
+
+.mobile-nav__panel {
+  position: relative;
+  width: min(86vw, 380px);
+  height: 100%;
+  background-color: var(--color-bg-primary);
+  border-left: 1px solid var(--color-border-subtle);
+  padding: 24px 28px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+}
+
+.mobile-nav__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.mobile-nav__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.mobile-nav__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-subtle);
+  cursor: pointer;
+  color: var(--color-text-primary);
+  transition: background-color var(--transition-fast);
+}
+
+.mobile-nav__close:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+.mobile-nav__links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-block: 32px;
+}
+
+.mobile-nav__link {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  padding: 10px 4px;
+  border-bottom: 1px solid rgba(33, 27, 24, 0.06);
+  transition: color var(--transition-fast), padding-left var(--transition-fast);
+}
+
+.mobile-nav__link:hover,
+.mobile-nav__link--active {
+  color: var(--color-text-primary);
+  padding-left: 8px;
+}
+
+.mobile-nav__link--active {
+  font-style: italic;
+  color: var(--color-champagne-deep);
+}
+
+.mobile-nav__index {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--color-champagne-deep);
+}
+
+.mobile-nav__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mobile-nav__cta {
+  width: 100%;
+  padding: 14px 24px;
+}
+
+.mobile-nav__tagline {
+  text-align: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+}

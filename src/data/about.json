@@ -1,0 +1,62 @@
+{
+  "eyebrow": "About Us",
+  "headingPrefix": "Turning Moments",
+  "headingSecondLine": "Into",
+  "headingHighlight": "Memories",
+  "intro": "We are a team of passionate wedding photographers who believe in the power of genuine emotions, natural moments and timeless storytelling.",
+  "ctaLabel": "Our Journey",
+  "ctaHref": "#story-philosophy",
+  "portraitImage": {
+    "src": "/images/about/photographer-portrait.jpg",
+    "alt": "Monochrome editorial portrait of wedding photographer capturing a candid moment"
+  },
+  "stats": [
+    {
+      "value": "500+",
+      "label": "Happy Couples"
+    },
+    {
+      "value": "8+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "1000+",
+      "label": "Memories Captured"
+    }
+  ],
+  "statement": {
+    "prefix": "Photography is not just about pictures,",
+    "highlight": "it's about feelings,",
+    "suffix": "and we are here to capture yours.",
+    "signature": "ShutterPage Photographer"
+  },
+  "story": {
+    "eyebrow": "OUR STORY",
+    "heading": "Editorial Vision, Authentic Emotion",
+    "paragraphs": [
+      "Founded in New Delhi over eight years ago, ShutterPage Photographer began with a shared obsession for unscripted light and honest human connection. What started with photographing intimate family ceremonies quickly evolved into an editorial studio trusted by couples across India and beyond.",
+      "Our creative team pairs an intuitive eye for warmth, heirlooms, and quiet emotional exchanges with architectural framing and documentary movement. Together, we blend into your celebration so you can live every moment fully without feeling staged."
+    ]
+  },
+  "philosophy": {
+    "eyebrow": "OUR PHILOSOPHY",
+    "heading": "Editorial Craft Meets Honest Emotion",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Unscripted Presence",
+        "description": "The truest photographs happen in the spaces between poses—a mother's tear, a quiet laugh before the pheras, or a fleeting glance across the mandap."
+      },
+      {
+        "number": "02",
+        "title": "Warm Editorial Light",
+        "description": "We compose with natural golden-hour light and painterly tones so your wedding album ages like fine print rather than passing colour trends."
+      },
+      {
+        "number": "03",
+        "title": "Heirloom Storytelling",
+        "description": "Every gallery is sequenced like a magazine feature—preserving both the grand scale of your venue and the delicate details you spent months curating."
+      }
+    ]
+  }
+}

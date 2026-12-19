@@ -1,0 +1,27 @@
+{
+  "eyebrow": "KIND WORDS",
+  "heading": "Stories From Our Couples",
+  "items": [
+    {
+      "id": "test-01",
+      "quote": "ShutterPage Photographer didn't just photograph our wedding—they preserved the warmth, laughter, and quiet tears we didn't even realise were happening around us. Every frame feels like a painting.",
+      "couple": "Ananya & Kabir",
+      "weddingLocation": "Udaipur Palace Wedding",
+      "year": "2026"
+    },
+    {
+      "id": "test-02",
+      "quote": "Neither of us liked posing for cameras, yet the ShutterPage team made us feel completely at ease from our very first coffee meeting. Looking through our gallery still gives us goosebumps.",
+      "couple": "Meera & Dev",
+      "weddingLocation": "New Delhi Garden Ceremony",
+      "year": "2025"
+    },
+    {
+      "id": "test-03",
+      "quote": "Their editorial eye for light and architectural framing turned our three-day Jaipur celebration into something straight out of a timeless magazine.",
+      "couple": "Tara & Vikram",
+      "weddingLocation": "Jaipur Heritage Celebration",
+      "year": "2025"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "heading": "Gallery",
+  "description": "A collection of our favourite moments",
+  "initialCount": 9,
+  "loadMoreStep": 6,
+  "categories": ["All", "Wedding", "Pre-Wedding", "Ceremony", "Reception"],
+  "items": [
+    {
+      "id": "gal-01",
+      "title": "Golden Hour Embrace",
+      "couple": "Ananya & Kabir",
+      "location": "Udaipur, Rajasthan",
+      "category": "Wedding",
+      "aspect": "portrait",
+      "src": "/images/gallery/wedding-embrace.jpg",
+      "alt": "Bride and groom embracing tenderly in warm golden-hour sunlight"
+    },
+    {
+      "id": "gal-02",
+      "title": "Floral Mandap Vows",
+      "couple": "Meera & Dev",
+      "location": "New Delhi",
+      "category": "Ceremony",
+      "aspect": "portrait",
+      "src": "/images/gallery/ceremony-mandap.jpg",
+      "alt": "Bride and groom seated under a blush and ivory floral wedding mandap"
+    },
+    {
+      "id": "gal-03",
+      "title": "Palace Courtyard Walk",
+      "couple": "Tara & Vikram",
+      "location": "Jaipur, Rajasthan",
+      "category": "Wedding",
+      "aspect": "portrait",
+      "src": "/images/gallery/wedding-palace.jpg",
+      "alt": "Newlywed couple walking hand in hand through a heritage Rajasthani sandstone arch"
+    },
+    {
+      "id": "gal-04",
+      "title": "Bridal Grace in Champagne",
+      "couple": "Sanya & Rohan",
+      "location": "Chhatarpur, New Delhi",
+      "category": "Wedding",
+      "aspect": "portrait",
+      "src": "/images/gallery/wedding-bride-portrait.jpg",
+      "alt": "Radiant Indian bride in champagne embroidered lehenga looking toward golden light"
+    },
+    {
+      "id": "gal-05",
+      "title": "Shower of Petals",
+      "couple": "Naina & Aditya",
+      "location": "Jodhpur, Rajasthan",
+      "category": "Ceremony",
+      "aspect": "landscape",
+      "src": "/images/gallery/ceremony-pheras.jpg",
+      "alt": "Couple laughing joyfully as family showers rose petals during the wedding pheras"
+    },
+    {
+      "id": "gal-06",
+      "title": "Hilltop Sunset Walk",
+      "couple": "Ishita & Aarav",
+      "location": "Kasauli, Himachal Pradesh",
+      "category": "Pre-Wedding",
+      "aspect": "portrait",
+      "src": "/images/gallery/prewedding-sunset.jpg",
+      "alt": "Couple walking hand in hand across golden hills at sunset"
+    },
+    {
+      "id": "gal-07",
+      "title": "First Dance Under Fairy Lights",
+      "couple": "Kavya & Siddharth",
+      "location": "Gurugram, NCR",
+      "category": "Reception",
+      "aspect": "portrait",
+      "src": "/images/gallery/reception-dance.jpg",
+      "alt": "Couple dancing beneath warm chandeliers and a canopy of golden fairy lights"
+    },
+    {
+      "id": "gal-08",
+      "title": "The Varmala Exchange",
+      "couple": "Diya & Pranav",
+      "location": "New Delhi",
+      "category": "Wedding",
+      "aspect": "portrait",
+      "src": "/images/gallery/wedding-varmala.jpg",
+      "alt": "Bride and groom exchanging pastel floral garlands under glowing chandeliers"
+    },
+    {
+      "id": "gal-09",
+      "title": "Sparkler Grand Exit",
+      "couple": "Rhea & Neil",
+      "location": "Goa",
+      "category": "Reception",
+      "aspect": "landscape",
+      "src": "/images/gallery/reception-sparklers.jpg",
+      "alt": "Newlyweds walking hand in hand through a glowing tunnel of wedding sparklers"
+    },
+    {
+      "id": "gal-10",
+      "title": "Henna & Heirloom Gold",
+      "couple": "Aisha & Karan",
+      "location": "New Delhi",
+      "category": "Ceremony",
+      "aspect": "portrait",
+      "src": "/images/gallery/ceremony-mehndi.jpg",
+      "alt": "Detailed close-up of bridal mehndi hands and antique gold bangles"
+    },
+    {
+      "id": "gal-11",
+      "title": "Afternoon in the Colonnade",
+      "couple": "Simran & Varun",
+      "location": "Jaipur, Rajasthan",
+      "category": "Pre-Wedding",
+      "aspect": "landscape",
+      "src": "/images/gallery/prewedding-colonnade.jpg",
+      "alt": "Couple laughing together along a sunlit sandstone heritage colonnade"
+    },
+    {
+      "id": "gal-12",
+      "title": "Twilight Silhouette",
+      "couple": "Zoya & Nikhil",
+      "location": "Jim Corbett, Uttarakhand",
+      "category": "Pre-Wedding",
+      "aspect": "landscape",
+      "src": "/images/gallery/prewedding-dusk.jpg",
+      "alt": "Bride and groom standing together in an open field during golden twilight"
+    }
+  ]
+}

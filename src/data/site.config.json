@@ -1,0 +1,48 @@
+{
+  "brandName": "ShutterPage",
+  "brandSubtitle": "PHOTOGRAPHER",
+  "fullBrandName": "ShutterPage Photographer",
+  "tagline": "Capturing Your Forever",
+  "logoPath": "/logos/shutterpage-logo.png",
+  "siteUrl": "https://shutterpagephotographer.com",
+  "locale": "en_IN",
+  "currency": "INR",
+  "currencySymbol": "₹",
+  "integrations": {
+    "googleSheets": {
+      "enabled": true,
+      "webAppUrl": "https://script.google.com/macros/s/AKfycbxt0g6Csb6d9fxOs_1jYwq1-V1AK_sV-2XtCTB8-ZX2WKI-4Bhw03lNjmALId-sJ5IqpQ/exec",
+      "sheetUrl": "https://docs.google.com/spreadsheets/d/1YKeYUDHBPKdn9ocPKGKd-541M8u0MDuLnnC_FToaq2o/edit?gid=0#gid=0",
+      "sheetName": "Enquiries"
+    }
+  },
+  "seo": {
+    "defaultTitle": "ShutterPage Photographer — Editorial Wedding Photography",
+    "titleTemplate": "%s | ShutterPage Photographer",
+    "defaultDescription": "Timeless editorial Indian wedding photography by ShutterPage Photographer in New Delhi and across destination venues. Real emotions, authentic storytelling, forever.",
+    "keywords": [
+      "Indian wedding photography",
+      "luxury wedding photographer New Delhi",
+      "editorial wedding photography",
+      "pre-wedding shoots India",
+      "destination wedding photography",
+      "ShutterPage Photographer"
+    ],
+    "ogImage": "/images/hero/hero-couple.jpg"
+  },
+  "finalCta": {
+    "heading": "Let's Capture Your Special Day",
+    "subheading": "Get in touch for bookings and enquiries.",
+    "buttonLabel": "Contact Us",
+    "buttonHref": "/contact",
+    "backgroundImage": "/images/hero/cta-couple.jpg",
+    "backgroundAlt": "Indian wedding couple embracing at golden dusk"
+  },
+  "footer": {
+    "copyright": "ShutterPage Photographer. All rights reserved.",
+    "locationNote": "New Delhi, India — Available Worldwide",
+    "creditLabel": "Made by",
+    "creditName": "GauravWebTech",
+    "creditUrl": "https://gauravwebtech.vercel.app/"
+  }
+}

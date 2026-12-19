@@ -1,0 +1,202 @@
+.contact-page {
+  width: 100%;
+  overflow-x: clip;
+}
+
+.contact-hero {
+  position: relative;
+  padding: 56px 0 72px;
+}
+
+.contact-hero__botanical {
+  position: absolute;
+  right: -24px;
+  top: 24px;
+  opacity: 0.36;
+  pointer-events: none;
+}
+
+.contact-hero__grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 0.92fr 1.15fr;
+  align-items: start;
+  gap: 56px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-info__title {
+  font-size: clamp(2.6rem, 4.8vw, 4.1rem);
+  line-height: 1.05;
+}
+
+.contact-info__subtitle {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 18px;
+}
+
+.contact-info__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.contact-info__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-info__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-info__value {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: 2px;
+}
+
+a.contact-info__value:hover {
+  color: var(--color-champagne-deep);
+}
+
+.contact-info__note {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--color-text-secondary);
+}
+
+.contact-info__whatsapp {
+  margin-top: 4px;
+}
+
+.contact-map-section {
+  padding: 12px 0 96px;
+}
+
+.contact-map-card {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-surface-card);
+  box-shadow: var(--shadow-card);
+}
+
+.contact-map-card__iframe {
+  width: 100%;
+  height: 320px;
+  border: 0;
+  display: block;
+  filter: sepia(0.24) saturate(0.82) contrast(0.95);
+}
+
+.contact-map-card__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 26px;
+  background-color: var(--color-bg-secondary);
+}
+
+.contact-map-card__city {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--color-text-primary);
+}
+
+.contact-map-card__full {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.contact-map-card__btn {
+  padding: 10px 20px;
+  font-size: 0.84rem;
+  flex-shrink: 0;
+}
+
+.contact-social {
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.contact-social__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.contact-social__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 22px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-surface-card);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.contact-social__pill:hover {
+  background-color: var(--color-text-primary);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.contact-social__handle {
+  font-weight: 400;
+  opacity: 0.72;
+}
+
+@media (max-width: 960px) {
+  .contact-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .contact-hero__botanical {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-hero {
+    padding: 36px 0 48px;
+  }
+
+  .contact-map-card__bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

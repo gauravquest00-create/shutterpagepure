@@ -1,0 +1,335 @@
+.hero-section {
+  position: relative;
+  min-height: clamp(580px, 82vh, 780px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 12px;
+  padding-bottom: 48px;
+}
+
+.hero-section__rail {
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  z-index: 5;
+}
+
+.hero-section__rail-line {
+  width: 1px;
+  height: 54px;
+  background-color: var(--color-champagne);
+  opacity: 0.7;
+}
+
+.hero-section__rail-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: var(--color-text-secondary);
+}
+
+.hero-section__botanical {
+  position: absolute;
+  left: -32px;
+  bottom: -24px;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-section__grid {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1fr 1.18fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-section__content {
+  position: relative;
+  z-index: 4;
+  padding-left: 28px;
+  padding-block: 44px;
+}
+
+.hero-section__headline {
+  font-family: var(--font-serif);
+  font-size: clamp(3.1rem, 6.2vw, 5.4rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+  margin-bottom: 24px;
+}
+
+.hero-section__line {
+  display: block;
+}
+
+.hero-section__subtitle {
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: var(--color-text-secondary);
+  max-width: 390px;
+  margin-bottom: 34px;
+}
+
+.hero-section__cta-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-section__reel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  padding: 6px 12px 6px 0;
+  transition: transform var(--transition-fast);
+}
+
+.hero-section__reel-btn:hover {
+  transform: translateX(4px);
+}
+
+.hero-section__play-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-primary);
+  padding-left: 2px;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.hero-section__reel-btn:hover .hero-section__play-circle {
+  background-color: var(--color-text-primary);
+  color: var(--color-white);
+  transform: scale(1.06);
+}
+
+.hero-section__reel-label {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  letter-spacing: 0.01em;
+}
+
+.hero-section__visual {
+  position: relative;
+  width: 100%;
+  min-height: clamp(500px, 72vh, 690px);
+}
+
+.hero-section__image-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+  background-color: var(--color-bg-soft-beige);
+}
+
+.hero-section__image {
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 1.1s var(--ease-editorial);
+}
+
+.hero-section__image-frame:hover .hero-section__image {
+  transform: scale(1.03);
+}
+
+/* Soft ivory feathered blend on the left edge so couple flows into the page */
+.hero-section__edge-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(248, 241, 233, 0.52) 0%,
+    rgba(248, 241, 233, 0.14) 16%,
+    transparent 38%
+  );
+  pointer-events: none;
+}
+
+.hero-section__wave {
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: -1px;
+  width: calc(100% + 2px);
+  height: 76px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Showreel Modal */
+.reel-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.reel-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(24, 19, 16, 0.76);
+  backdrop-filter: blur(6px);
+}
+
+.reel-modal__card {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 760px);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-dark-section);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
+}
+
+.reel-modal__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(33, 27, 24, 0.72);
+  color: var(--color-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.reel-modal__close:hover {
+  background-color: var(--color-text-primary);
+}
+
+.reel-modal__poster {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: flex-end;
+  padding: 36px;
+}
+
+.reel-modal__poster-img {
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.reel-modal__poster-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 18, 15, 0.2) 0%,
+    rgba(24, 18, 15, 0.88) 100%
+  );
+}
+
+.reel-modal__poster-info {
+  position: relative;
+  z-index: 3;
+  color: var(--color-white);
+  max-width: 540px;
+}
+
+.reel-modal__badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--color-champagne);
+  margin-bottom: 10px;
+}
+
+.reel-modal__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  color: var(--color-white);
+  margin-bottom: 10px;
+}
+
+.reel-modal__note {
+  font-size: 0.94rem;
+  color: rgba(248, 241, 233, 0.85);
+  margin-bottom: 22px;
+}
+
+@media (max-width: 1120px) {
+  .hero-section__rail {
+    display: none;
+  }
+
+  .hero-section__content {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 16px;
+    padding-bottom: 32px;
+  }
+
+  .hero-section__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-section__visual {
+    order: -1;
+    min-height: 430px;
+  }
+
+  .hero-section__edge-fade {
+    background: linear-gradient(
+      180deg,
+      transparent 55%,
+      rgba(248, 241, 233, 0.35) 100%
+    );
+  }
+
+  .hero-section__content {
+    padding-block: 8px 16px;
+  }
+
+  .hero-section__headline {
+    font-size: clamp(2.65rem, 10vw, 3.6rem);
+    margin-bottom: 16px;
+  }
+
+  .hero-section__subtitle {
+    margin-bottom: 24px;
+  }
+
+  .hero-section__botanical {
+    display: none;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "heading": "Follow Us",
+  "links": [
+    {
+      "platform": "Instagram",
+      "handle": "@shutterpagephotographer",
+      "url": "https://instagram.com/shutterpagephotographer"
+    },
+    {
+      "platform": "YouTube",
+      "handle": "ShutterPage Films",
+      "url": "https://youtube.com/@shutterpagephotographer"
+    },
+    {
+      "platform": "Pinterest",
+      "handle": "ShutterPage Moodboards",
+      "url": "https://pinterest.com/shutterpagephotographer"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+.editorial-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--color-bg-soft-beige);
+}
+
+.editorial-image--editorial {
+  border-radius: 6px;
+}
+
+.editorial-image--soft {
+  border-radius: 14px;
+}
+
+.editorial-image--arch {
+  border-radius: 999px 999px 10px 10px;
+}
+
+.editorial-image--wave {
+  border-radius: 18px 18px 18px 18px;
+}
+
+.editorial-image__img {
+  object-fit: cover;
+  transition: transform 760ms var(--ease-editorial);
+}
+
+.editorial-image:hover .editorial-image__img {
+  transform: scale(1.045);
+}

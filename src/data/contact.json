@@ -1,0 +1,35 @@
+{
+  "heading": "Get in Touch",
+  "subtitle": "Let's plan your perfect shoot together.",
+  "phone": "+91 8860827578",
+  "phoneNote": "Call us anytime",
+  "email": "hello@shutterpagephotographer.com",
+  "emailNote": "Drop us an email",
+  "studioAddress": "New Delhi, India",
+  "studioAddressFull": "Studio 14, Mehrauli Heritage Lane, New Delhi 110030, India",
+  "studioNote": "Visit our studio",
+  "studioHours": "Tuesday – Sunday, 11:00 AM – 7:00 PM (By Appointment)",
+  "whatsapp": {
+    "number": "918860827578",
+    "buttonLabel": "Chat on WhatsApp",
+    "defaultMessage": "Hi ShutterPage Photographer! We would love to enquire about wedding photography availability for our upcoming celebration."
+  },
+  "map": {
+    "embedQuery": "Mehrauli, New Delhi, India",
+    "latitude": 28.5245,
+    "longitude": 77.1855,
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Mehrauli+New+Delhi+India"
+  },
+  "eventTypes": [
+    "Full Wedding Coverage",
+    "Pre-Wedding Shoot",
+    "Intimate Ceremony",
+    "Reception & Sangeet",
+    "Destination Wedding"
+  ],
+  "form": {
+    "submitLabel": "Send Message",
+    "successMessage": "Thank you! Your wedding enquiry has been saved to our studio log. We will get back to you within 24 hours.",
+    "demoNotice": "Google Sheets Setup Pending: Paste your deployed Google Apps Script Web App URL into src/data/site.config.json (integrations.googleSheets.webAppUrl) to store enquiries live. Meanwhile, send your enquiry directly via WhatsApp or Email below."
+  }
+}

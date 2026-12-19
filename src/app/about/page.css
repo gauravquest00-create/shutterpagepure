@@ -1,0 +1,190 @@
+.about-page {
+  width: 100%;
+  overflow-x: clip;
+}
+
+.about-hero {
+  padding: 56px 0 72px;
+}
+
+.about-hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.about-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.about-hero__eyebrow {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  color: var(--color-champagne-deep);
+}
+
+.about-hero__title {
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(2.5rem, 4.8vw, 4.1rem);
+  line-height: 1.06;
+}
+
+.about-hero__intro {
+  font-size: 1rem;
+  line-height: 1.78;
+  color: var(--color-text-secondary);
+  max-width: 430px;
+}
+
+.about-hero__cta {
+  margin-top: 8px;
+}
+
+.about-hero__portrait-wrap {
+  position: relative;
+  max-width: 420px;
+  width: 100%;
+  justify-self: end;
+}
+
+.about-hero__botanical {
+  position: absolute;
+  right: -28px;
+  bottom: -18px;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.about-statement {
+  padding: 72px 0;
+  text-align: center;
+}
+
+.about-statement__inner {
+  max-width: 760px;
+}
+
+.about-statement__quote-mark {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 4rem;
+  line-height: 0.6;
+  color: var(--color-text-primary);
+  margin-bottom: 18px;
+}
+
+.about-statement__text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  line-height: 1.42;
+  color: var(--color-text-primary);
+  margin-bottom: 22px;
+}
+
+.about-statement__signature {
+  font-size: 2.4rem;
+  color: var(--color-text-primary);
+}
+
+.about-story {
+  padding: 72px 0 96px;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.about-story__grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.15fr;
+  gap: 48px;
+  margin-bottom: 80px;
+}
+
+.about-story__left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-story__heading {
+  font-size: clamp(2rem, 3.4vw, 2.8rem);
+}
+
+.about-story__right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-story__paragraph {
+  font-size: 0.98rem;
+  line-height: 1.82;
+  color: var(--color-text-secondary);
+}
+
+.about-philosophy__header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.about-philosophy__heading {
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+}
+
+.about-philosophy__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.philosophy-pillar {
+  padding: 32px 28px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.philosophy-pillar__num {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--color-champagne-deep);
+}
+
+.philosophy-pillar__title {
+  font-family: var(--font-serif);
+  font-size: 1.48rem;
+  color: var(--color-text-primary);
+}
+
+.philosophy-pillar__desc {
+  font-size: 0.92rem;
+  line-height: 1.72;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 900px) {
+  .about-hero {
+    padding: 32px 0 56px;
+  }
+
+  .about-hero__grid,
+  .about-story__grid,
+  .about-philosophy__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-hero__portrait-wrap {
+    justify-self: center;
+    max-width: 360px;
+  }
+}

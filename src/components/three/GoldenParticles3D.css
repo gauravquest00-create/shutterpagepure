@@ -1,0 +1,14 @@
+.golden-particles-3d {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.92;
+}
+
+.golden-particles-3d canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}

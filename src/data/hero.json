@@ -1,0 +1,50 @@
+{
+  "slideIndex": "01 / 06",
+  "headlinePrefix": "Capturing",
+  "headlineSecondLine": "Your",
+  "headlineHighlight": "Forever",
+  "subtitle": "Timeless photography. Real emotions. A beautiful story, forever.",
+  "reelCta": {
+    "label": "Watch Our Reel",
+    "videoTitle": "ShutterPage Photographer — 2026 Wedding Film Showreel",
+    "duration": "02:45",
+    "previewNote": "A curated visual poem of intimate vows, golden-hour portraits, and grand celebrations across Udaipur, Jaipur, and New Delhi."
+  },
+  "heroImage": {
+    "src": "/images/hero/hero-couple.jpg",
+    "alt": "Indian wedding couple embracing warmly in golden-hour sunlight"
+  },
+  "storySection": {
+    "eyebrow": "ABOUT US",
+    "headingPrefix": "A Passion for",
+    "headingHighlight": "Storytelling",
+    "description": "We're more than photographers — we're storytellers. We capture the candid moments, the emotions and the magic that make your wedding unique.",
+    "ctaLabel": "Know More",
+    "ctaHref": "/about",
+    "scriptNote": "Let's create something beautiful together",
+    "images": [
+      {
+        "src": "/images/about/story-mehndi.jpg",
+        "alt": "Close-up of Indian bride's intricate mehndi hands and antique gold bangles",
+        "caption": "Intimate Details"
+      },
+      {
+        "src": "/images/about/story-mandap.jpg",
+        "alt": "Grand floral outdoor wedding mandap with bride and groom in ceremony",
+        "caption": "Sacred Vows"
+      },
+      {
+        "src": "/images/about/story-bride.jpg",
+        "alt": "Smiling Indian bride in champagne embroidered lehenga in golden sunlight",
+        "caption": "Bridal Grace"
+      }
+    ]
+  },
+  "servicesPreview": {
+    "eyebrow": "OUR SERVICES",
+    "heading": "Complete Wedding Photography Services",
+    "description": "From intimate ceremonies to grand celebrations, we capture every moment of your special day.",
+    "ctaLabel": "View Services",
+    "ctaHref": "/services"
+  }
+}
